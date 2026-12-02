@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="/assets/coin-180.png">
 <link rel="stylesheet" href="/assets/site.css">
 <script defer src="https://stats.1v1battles.com/nv.js" data-website-id="b8356de6-1ca0-417b-86be-2621efbf560c"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://plutuscrypto.com/"},{"@type":"ListItem","position":2,"name":"Product","item":"https://plutuscrypto.com/product/"}]},{"@id":"https://plutuscrypto.com/#service","@type":"Service","name":"Crypto payment processing","provider":{"@id":"https://plutuscrypto.com/#organization"},"url":"https://plutuscrypto.com/product/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://plutuscrypto.com/"},{"@type":"ListItem","position":2,"name":"Product","item":"https://plutuscrypto.com/product/"}]},{"@id":"https://plutuscrypto.com/#service","@type":"Service","name":"Crypto payment processing","provider":{"@id":"https://plutuscrypto.com/#organization"},"url":"https://plutuscrypto.com/product/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a crypto payment reversible?","acceptedAnswer":{"@type":"Answer","text":"No. A confirmed transfer cannot be pulled back by the sender, so there are no chargebacks. A refund is your decision and goes out in one click from the payment's page."}},{"@type":"Question","name":"Do I hold crypto when a customer pays?","acceptedAnswer":{"@type":"Answer","text":"Not unless you want to. The default is to convert at the moment of payment and settle euros, pounds or dollars to your bank. Holding a stablecoin balance is optional."}},{"@type":"Question","name":"What if the customer pays too little or too late?","acceptedAnswer":{"@type":"Answer","text":"An underpayment is held for your decision, with no fee taken until you decide. If the customer pays after the fifteen minute lock, the payment is re quoted at the new rate and either side can walk away. An overpayment is held for you without a fee."}}]}]}</script>
 </head>
 <body class="" data-path="/product/">
 
@@ -326,6 +326,34 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<section id="how-it-works" style="padding-top:0">
+  <div class="frame">
+    <div class="section-head reveal">
+      <p class="eyebrow">Under the hood</p>
+      <h2 class="display">How does a <span class="gold-text">crypto payment</span> work?</h2>
+      <p class="lede">A crypto payment works like this: your customer sees the price in your currency, picks an asset and scans a QR code with any wallet or exchange. The rate is locked for 15 minutes, the network confirms the transfer and the gateway converts it and pays you in euros, pounds or dollars on the next business day.</p>
+    </div>
+    <div class="split split-even">
+      <div class="struck card reveal">
+        <div class="rail">
+          <div class="rail-fill"></div>
+          <div class="rail-step"><span class="dot">1</span><div><h3>The customer picks crypto</h3><p>On the hosted checkout, the widget, a payment link or the in store terminal. The amount is shown in your settlement currency, next to thirteen assets on eight networks or a shortlist you choose.</p></div></div>
+          <div class="rail-step"><span class="dot">2</span><div><h3>The rate is locked</h3><p>From the moment the page opens, the rate holds for fifteen minutes and stays locked while the payment confirms. Price swings during checkout are not your problem.</p></div></div>
+          <div class="rail-step"><span class="dot">3</span><div><h3>Scan and send</h3><p>The customer scans the QR code or copies the address from any wallet or exchange. The payment shows as detected as soon as the network sees it.</p></div></div>
+          <div class="rail-step"><span class="dot">4</span><div><h3>Confirmed, then released</h3><p>After the network confirms it, you receive the signed <code class="mono" style="color:var(--gold-lit)">payment.confirmed</code> webhook. For Bitcoin that is two confirmations, typically about 20 minutes. Release rules per amount let you ship small orders sooner and hold big ones for finality.</p></div></div>
+          <div class="rail-step"><span class="dot">5</span><div><h3>Paid in your currency</h3><p>Confirmed payments are bundled into one bank payout on the next business day, by SEPA or Faster Payments. Three percent per transaction covers conversion, network fees and settlement.</p></div></div>
+        </div>
+      </div>
+      <div class="reveal" style="display:grid;gap:12px;align-content:start">
+        <details class="faq"><summary>Is a crypto payment reversible?</summary><p>No. A confirmed transfer cannot be pulled back by the sender, so there are no chargebacks. A refund is your decision and goes out in one click from the payment's page.</p></details>
+        <details class="faq"><summary>Do I hold crypto when a customer pays?</summary><p>Not unless you want to. The default is to convert at the moment of payment and settle euros, pounds or dollars to your bank. Holding a stablecoin balance is optional.</p></details>
+        <details class="faq"><summary>What if the customer pays too little or too late?</summary><p>An underpayment is held for your decision, with no fee taken until you decide. If the customer pays after the fifteen minute lock, the payment is re quoted at the new rate and either side can walk away. An overpayment is held for you without a fee.</p></details>
+        <p style="margin-top:8px"><a href="/currencies/#accept-bitcoin" style="color:var(--gold)">Step by step: how to accept Bitcoin</a> · <a href="/demo/" style="color:var(--gold)">Try the live demo</a> · <a href="/contact/" style="color:var(--gold)">Talk to us</a></p>
+      </div>
+    </div>
   </div>
 </section>
 
